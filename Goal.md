@@ -1,0 +1,3 @@
+- Retrive the Genome data
+- Alignment
+- Analysis
