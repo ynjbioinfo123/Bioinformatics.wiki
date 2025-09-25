@@ -1,1 +1,1 @@
-Welcome to the Bioinformatics wiki!
+AI in Genomics
